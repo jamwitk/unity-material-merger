@@ -1,0 +1,10 @@
+{
+    "name": "Jamwitk.Materialmerger.Editor",
+    "references": [
+      "Jamwitk.Materialmerger"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": []
+}

@@ -1,0 +1,19 @@
+{
+  "name": "com.jamwitk.materialmerger",
+  "displayName": "Material Merger",
+  "version": "0.1.0",
+  "unity": "6000.3",
+  "unityRelease": "1f1",
+  "description": "<size=16><b>Material Merger \u2014 Unity Editor Tool</b></size>\r\n\r\nA small Unity EditorWindow utility that merges an object\u2019s sub-mesh materials into a <b>single material + texture atlas</b>, while <b>preserving tiling/offset and UV wrapping</b>. This is useful when you want to reduce draw calls or prepare meshes for export/optimization without losing how textures were originally mapped.\r\n\r\n<size=14><b>Features</b></size>\r\n\r\n\u2022 <b>One-click merge</b> for the currently selected GameObject\r\n\u2022 Creates a <b>texture atlas</b> from the object\u2019s materials\r\n\u2022 Rebuilds mesh UVs to preserve:\r\n   - <b>Tiling</b> (texture scale)\r\n   - <b>Offset</b>\r\n   - <b>UV wrapping</b> behavior (works with tiled UVs)\r\n\u2022 Supports common texture properties:\r\n   - Built-in/Standard workflows (<b>_MainTex</b>)\r\n   - URP workflows (<b>_BaseMap</b>)\r\n\u2022 Outputs a <b>new merged mesh</b> (does not modify the original mesh in-place)\r\n\r\n<size=14><b>Requirements</b></size>\r\n\r\n\u2022 Unity 2022.3+ (should work on earlier versions too, but this is the tested baseline)\r\n\u2022 The selected GameObject must have:\r\n   - <b>MeshFilter</b>\r\n   - <b>MeshRenderer</b>\r\n\u2022 Source materials should use a main/base texture for best results.",
+  "dependencies": {
+    "com.unity.test-framework": "1.6.0"
+  },
+  "author": {
+    "name": "Jamshid Abdukarimov",
+    "url": "http://cmeo.dev",
+    "email": "contact@cmeo.dev"
+  },
+  "changelogUrl": "https://example.com/changelog.html",
+  "documentationUrl": "https://example.com/",
+  "licensesUrl": "https://example.com/licensing.html"
+}
