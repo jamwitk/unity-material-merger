@@ -101,18 +101,6 @@ The tool currently works on standard Mesh-based renderers. If you’re using `Sk
 - Verify texture import settings allow reading if your implementation requires it.
 - Reduce texture sizes or atlas size/padding.
 
-## Roadmap Ideas (Optional)
-
-- Support multiple texture sets (albedo + normal + metallic + emission atlases)
-- Handle `SkinnedMeshRenderer`
-- Save generated assets automatically (`.asset` mesh, `.png` atlas, `.mat` material)
-- Add preview + per-material overrides in the window
-
-## License
-
-Choose a license before publishing (common choices: **MIT**, **Apache-2.0**).  
-Add a `LICENSE` file at the repository root.
-
 ## Contributing
 
 PRs and issues are welcome:
