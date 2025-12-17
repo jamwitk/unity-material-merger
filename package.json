@@ -13,7 +13,7 @@
     "url": "http://cmeo.dev",
     "email": "contact@cmeo.dev"
   },
-  "changelogUrl": "https://example.com/changelog.html",
-  "documentationUrl": "https://example.com/",
-  "licensesUrl": "https://example.com/licensing.html"
+  "changelogUrl": "https://github.com/jamwitk/unity-material-merger/blob/main/CHANGELOG.md",
+  "documentationUrl": "https://github.com/jamwitk/unity-material-merger",
+  "licensesUrl": "https://github.com/jamwitk/unity-material-merger/blob/main/LICENSE"
 }
